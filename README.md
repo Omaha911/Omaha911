@@ -1,16 +1,36 @@
-## Hi there 👋
+# Hello there, I'm Omaha911 🐛
 
-<!--
-**Omaha911/Omaha911** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud engineer who is into espresso and writing
 
-Here are some ideas to get you started:
+I'm a cloud engineer. Runs on caffeine and curiosity. Writing from Las Vegas, NV, USA.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Right now
+
+- 🔨 Building a notes app
+- 🧪 Exploring databases
+- 📚 Learning TypeScript and OCaml
+
+## Spoken languages
+
+- Speaks Indonesian
+
+## Daily drivers
+
+- Python & SQL
+- Java & Kotlin
+- Go & PostgreSQL
+- Kotlin
+- C++
+- Rust & WebAssembly
+
+## Off the clock
+
+- ⚡ I name my servers after Greek gods.
+
+## About me
+
+- 💬 Ask me about side projects
+- 🗣️ Learning Ukrainian
+- 🌱 Learning Polish and Czech
+
+_Cheers!_
